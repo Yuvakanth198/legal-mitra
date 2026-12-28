@@ -4,131 +4,225 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LEGAL MITRA | Digital Legal Drafts</title>
+<meta name="description" content="LEGAL MITRA - English and Telugu legal drafting templates for advocates and law students in India.">
+<title>LEGAL MITRA | Digital Legal Drafting Companion</title>
 <style>
+:root{--navy:#142747;--gold:#e8b85b;--light:#f5f7fb;--text:#26334b;--muted:#69758a}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f8fc;color:#17233d;line-height:1.6}
-header{background:#101d36;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:23px;font-weight:bold;letter-spacing:1px}
-.logo span{color:#e8b85b}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{padding:75px 8%;background:linear-gradient(120deg,#142747,#263f68);color:white;text-align:center}
-.hero h1{font-size:38px;margin-bottom:15px}
-.hero p{font-size:17px;color:#e0e7f3;max-width:650px;margin:0 auto 25px}
-.btn{display:inline-block;background:#e8b85b;color:#142747;padding:12px 23px;border-radius:6px;text-decoration:none;font-weight:bold}
-section{padding:48px 7%}
-.heading{text-align:center;margin-bottom:28px}
-.heading h2{font-size:27px;color:#142747}
-.heading p{color:#68748a}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:white;padding:23px;border-radius:10px;box-shadow:0 4px 18px #17233d12;border:1px solid #e9edf4}
-.card h3{color:#172d50;margin-bottom:9px}
-.card p{color:#657087;font-size:14px;margin-bottom:15px}
-.price{font-size:21px;font-weight:bold;color:#a87920;margin-bottom:12px}
-.smallbtn{display:inline-block;background:#172d50;color:white;padding:9px 15px;border-radius:5px;text-decoration:none;font-size:13px}
+html{scroll-behavior:smooth}
+body{font-family:Arial,"Noto Sans Telugu",sans-serif;background:var(--light);color:var(--text);line-height:1.65}
+a{text-decoration:none}
+header{background:var(--navy);color:white;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap}
+nav a{color:white;font-size:14px}
+nav a:hover{color:var(--gold)}
+.lang{background:var(--gold);border:0;border-radius:5px;padding:9px 13px;font-weight:bold;cursor:pointer;color:var(--navy)}
+.hero{background:linear-gradient(120deg,#101e37,#294a77);color:white;text-align:center;padding:80px 7%}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin-bottom:18px}
+.hero p{max-width:720px;margin:0 auto 25px;color:#e1e8f3;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 23px;border-radius:6px;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{opacity:.88}
+.btn-dark{background:var(--navy);color:white}
+section{padding:55px 7%}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:29px;color:var(--navy)}
+.heading p{color:var(--muted);margin-top:7px}
+.search{max-width:550px;margin:0 auto 28px;display:flex;gap:8px}
+.search input{width:100%;padding:13px;border:1px solid #d9dfeb;border-radius:7px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:19px}
+.card{background:white;border:1px solid #e5eaf2;border-radius:12px;padding:23px;box-shadow:0 5px 18px #1427470c;display:flex;flex-direction:column;align-items:flex-start}
+.card h3{color:var(--navy);font-size:19px;margin-bottom:9px}
+.card p{color:var(--muted);font-size:14px;margin-bottom:15px}
+.card .price{font-size:23px;font-weight:bold;color:#a87920;margin:8px 0}
+.card .btn{margin-top:auto}
+.tag{background:#edf2f9;color:var(--navy);font-size:12px;padding:5px 9px;border-radius:20px;margin-bottom:12px}
+.featured{border:2px solid var(--gold)}
 .info{background:#edf1f8;text-align:center}
-.info p{max-width:700px;margin:10px auto;color:#59667b}
-footer{background:#101d36;color:#dce3ee;text-align:center;padding:25px;font-size:13px}
-footer a{color:#e8b85b}
-@media(max-width:600px){.hero h1{font-size:29px}nav a{margin:0 5px}.hero{padding:55px 6%}}
+.info p{max-width:760px;margin:10px auto;color:#56647b}
+.steps{max-width:800px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.step{background:white;padding:20px;border-radius:10px;text-align:center}
+.step strong{color:var(--navy);display:block;margin-bottom:6px}
+.faq{max-width:800px;margin:auto}
+details{background:white;margin:10px 0;padding:16px;border-radius:8px}
+summary{font-weight:bold;cursor:pointer;color:var(--navy)}
+details p{margin-top:10px;color:var(--muted)}
+.contact{text-align:center}
+footer{background:#101d36;color:#dce3ee;text-align:center;padding:30px 7%;font-size:13px}
+footer a{color:var(--gold);margin:0 7px}
+.disclaimer{font-size:12px;color:#8d9ab0;margin-top:15px}
+.whatsapp{position:fixed;bottom:20px;right:18px;background:#168c52;color:white;padding:13px 17px;border-radius:30px;font-weight:bold;box-shadow:0 4px 14px #0002;z-index:5}
+[hidden]{display:none!important}
+@media(max-width:600px){
+header{justify-content:center}
+nav{justify-content:center;gap:12px}
+.hero{padding:60px 6%}
+section{padding:42px 6%}
+.heading h2{font-size:25px}
+}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">LEGAL <span>MITRA</span></div>
+<a class="logo" href="#home" style="color:white">LEGAL <span>MITRA</span></a>
 <nav>
-<a href="#home">Home</a>
-<a href="#bundles">Drafts</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+<a href="#home" data-en="Home" data-te="హోమ్">Home</a>
+<a href="#bundles" data-en="Drafts" data-te="డ్రాఫ్ట్స్">Drafts</a>
+<a href="#about" data-en="About" data-te="మా గురించి">About</a>
+<a href="#faq" data-en="FAQ" data-te="ప్రశ్నలు">FAQ</a>
+<a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+<button class="lang" onclick="toggleLanguage()">తెలుగు</button>
 </nav>
 </header>
 
+<main>
 <div class="hero" id="home">
-<h1>Your Digital Legal Drafting Companion</h1>
-<p>Explore useful legal drafting templates for advocates, junior advocates and law students. English and Telugu resources in one place.</p>
-<a class="btn" href="#bundles">Explore Draft Bundles</a>
+<h1 data-en="Your Digital Legal Drafting Companion" data-te="మీ డిజిటల్ లీగల్ డ్రాఫ్టింగ్ సహచరుడు">Your Digital Legal Drafting Companion</h1>
+<p data-en="Explore organised legal drafting templates for advocates, junior advocates and law students across India. Available in English and Telugu." data-te="భారతదేశంలోని అడ్వకేట్లు, జూనియర్ అడ్వకేట్లు మరియు న్యాయ విద్యార్థుల కోసం ఇంగ్లీష్ మరియు తెలుగులో లీగల్ డ్రాఫ్టింగ్ టెంప్లేట్స్.">Explore organised legal drafting templates for advocates, junior advocates and law students across India. Available in English and Telugu.</p>
+<a class="btn" href="#bundles" data-en="Explore Draft Bundles" data-te="డ్రాఫ్ట్ బండిల్స్ చూడండి">Explore Draft Bundles</a>
 </div>
 
 <section id="bundles">
 <div class="heading">
-<h2>Explore Legal Draft Bundles</h2>
-<p>Practical drafting resources for your legal practice</p>
+<h2 data-en="Explore Legal Draft Bundles" data-te="లీగల్ డ్రాఫ్ట్ బండిల్స్">Explore Legal Draft Bundles</h2>
+<p data-en="Choose the drafting resources you need" data-te="మీకు అవసరమైన డ్రాఫ్టింగ్ ఫార్మాట్లను ఎంచుకోండి">Choose the drafting resources you need</p>
 </div>
-<div class="grid">
-<div class="card">
-<h3>Legal Notices</h3>
-<p>Money recovery, property, cheque bounce and other notice templates.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="search">
+<input id="searchBox" type="search" placeholder="Search legal drafts..." aria-label="Search legal drafts" oninput="filterCards()">
 </div>
-<div class="card">
-<h3>Affidavits & Declarations</h3>
-<p>General affidavits, name change, NOC and undertaking formats.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="grid" id="productGrid">
+
+<div class="card featured" data-search="legal notices money recovery property cheque bounce">
+<span class="tag" data-en="Featured Product" data-te="ప్రత్యేక ఉత్పత్తి">Featured Product</span>
+<h3 data-en="25 Legal Notice Templates" data-te="25 లీగల్ నోటీస్ టెంప్లేట్స్">25 Legal Notice Templates</h3>
+<p data-en="A collection of legal notice drafting formats for common situations. English and Telugu versions are planned." data-te="సాధారణ అవసరాల కోసం లీగల్ నోటీస్ డ్రాఫ్టింగ్ ఫార్మాట్ల సమాహారం. ఇంగ్లీష్ మరియు తెలుగు వెర్షన్లు రూపొందించాల్సి ఉన్నాయి.">A collection of legal notice drafting formats for common situations. English and Telugu versions are planned.</p>
+<div class="price">₹99</div>
+<p data-en="Digital product · Launch preparation" data-te="డిజిటల్ ప్రోడక్ట్ · ప్రారంభానికి సిద్ధమవుతోంది">Digital product · Launch preparation</p>
+<a class="btn btn-dark" href="#contact" data-en="Buy Now – ₹99" data-te="ఇప్పుడే కొనండి – ₹99">Buy Now – ₹99</a>
 </div>
-<div class="card">
-<h3>Property Documents</h3>
-<p>Sale agreements, rental agreements, gift and partition formats.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="card" data-search="affidavits declarations name change noc">
+<span class="tag">01</span>
+<h3 data-en="Affidavits & Declarations" data-te="అఫిడవిట్లు మరియు డిక్లరేషన్లు">Affidavits & Declarations</h3>
+<p data-en="General affidavits, name change, declarations and undertakings." data-te="జనరల్ అఫిడవిట్లు, పేరు మార్పు, డిక్లరేషన్లు మరియు అండర్‌టేకింగ్స్.">General affidavits, name change, declarations and undertakings.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
 </div>
-<div class="card">
-<h3>Civil Court Drafts</h3>
-<p>Plaints, written statements, injunction and petition formats.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="card" data-search="property sale rental lease gift partition">
+<span class="tag">02</span>
+<h3 data-en="Property Documents" data-te="ఆస్తి పత్రాలు">Property Documents</h3>
+<p data-en="Sale agreements, rental agreements, gift and partition formats." data-te="సేల్ అగ్రిమెంట్లు, అద్దె ఒప్పందాలు, గిఫ్ట్ మరియు పార్టిషన్ ఫార్మాట్లు.">Sale agreements, rental agreements, gift and partition formats.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
 </div>
-<div class="card">
-<h3>Criminal Court Drafts</h3>
-<p>Bail applications, complaints and other drafting resources.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="card" data-search="civil court plaint written statement injunction">
+<span class="tag">03</span>
+<h3 data-en="Civil Court Drafts" data-te="సివిల్ కోర్టు డ్రాఫ్ట్స్">Civil Court Drafts</h3>
+<p data-en="Plaints, written statements, injunction and petition formats." data-te="ప్లెయింట్లు, రాతపూర్వక సమాధానాలు, ఇంజంక్షన్ మరియు పిటిషన్ ఫార్మాట్లు.">Plaints, written statements, injunction and petition formats.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
 </div>
-<div class="card">
-<h3>Family Court Drafts</h3>
-<p>Divorce, maintenance and child custody drafting resources.</p>
-<div class="price">Coming Soon</div>
-<a class="smallbtn" href="#contact">View Details</a>
+
+<div class="card" data-search="criminal court bail complaint petition">
+<span class="tag">04</span>
+<h3 data-en="Criminal Court Drafts" data-te="క్రిమినల్ కోర్టు డ్రాఫ్ట్స్">Criminal Court Drafts</h3>
+<p data-en="Bail applications, criminal complaints and petition formats." data-te="బెయిల్ అప్లికేషన్లు, క్రిమినల్ కంప్లైంట్లు మరియు పిటిషన్ ఫార్మాట్లు.">Bail applications, criminal complaints and petition formats.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
 </div>
+
+<div class="card" data-search="family court divorce maintenance custody">
+<span class="tag">05</span>
+<h3 data-en="Family Court Drafts" data-te="ఫ్యామిలీ కోర్టు డ్రాఫ్ట్స్">Family Court Drafts</h3>
+<p data-en="Divorce, maintenance and child custody drafting resources." data-te="విడాకులు, మెయింటెనెన్స్ మరియు పిల్లల సంరక్షణకు సంబంధించిన డ్రాఫ్ట్స్.">Divorce, maintenance and child custody drafting resources.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
+</div>
+
+<div class="card" data-search="consumer court complaint">
+<span class="tag">06</span>
+<h3 data-en="Consumer Court Drafts" data-te="కన్స్యూమర్ కోర్టు డ్రాఫ్ట్స్">Consumer Court Drafts</h3>
+<p data-en="Consumer complaints and related formats." data-te="వినియోగదారుల ఫిర్యాదులు మరియు సంబంధిత ఫార్మాట్లు.">Consumer complaints and related formats.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
+</div>
+
+<div class="card" data-search="rti application police complaint labour employment">
+<span class="tag">07</span>
+<h3 data-en="RTI & Other Applications" data-te="RTI మరియు ఇతర అప్లికేషన్లు">RTI & Other Applications</h3>
+<p data-en="RTI applications, police complaints and employment formats." data-te="RTI అప్లికేషన్లు, పోలీస్ ఫిర్యాదులు మరియు ఉద్యోగ సంబంధిత ఫార్మాట్లు.">RTI applications, police complaints and employment formats.</p>
+<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
+</div>
+
 </div>
 </section>
 
 <section class="info" id="about">
-<div class="heading"><h2>About Legal Mitra</h2></div>
-<p>LEGAL MITRA is a digital platform designed to make legal drafting resources easier to explore and access. Our goal is to support legal professionals and law students with organised drafting templates.</p>
+<div class="heading">
+<h2 data-en="About Legal Mitra" data-te="లీగల్ మిత్ర గురించి">About Legal Mitra</h2>
+</div>
+<p data-en="LEGAL MITRA is a digital platform concept designed to organise legal drafting resources for advocates and law students. Our goal is to make useful templates easier to discover and access." data-te="LEGAL MITRA అనేది అడ్వకేట్లు మరియు న్యాయ విద్యార్థుల కోసం లీగల్ డ్రాఫ్టింగ్ వనరులను ఒకచోట అందించాలనే లక్ష్యంతో రూపొందించిన డిజిటల్ వేదిక.">LEGAL MITRA is a digital platform concept designed to organise legal drafting resources for advocates and law students. Our goal is to make useful templates easier to discover and access.</p>
 </section>
 
-<section id="contact">
+<section>
 <div class="heading">
-<h2>Get in Touch</h2>
-<p>For product enquiries and support, contact us.</p>
+<h2 data-en="How It Works" data-te="ఇది ఎలా పనిచేస్తుంది">How It Works</h2>
 </div>
-<div style="text-align:center">
-<a class="btn" href="mailto:your-email@example.com">Email Us</a>
+<div class="steps">
+<div class="step"><strong data-en="1. Explore" data-te="1. పరిశీలించండి">1. Explore</strong><span data-en="Browse the available bundles." data-te="అందుబాటులో ఉన్న బండిల్స్ చూడండి.">Browse the available bundles.</span></div>
+<div class="step"><strong data-en="2. Choose" data-te="2. ఎంచుకోండి">2. Choose</strong><span data-en="Review product details before purchase." data-te="కొనుగోలు ముందు వివరాలు పరిశీలించండి.">Review product details before purchase.</span></div>
+<div class="step"><strong data-en="3. Purchase" data-te="3. కొనుగోలు">3. Purchase</strong><span data-en="Secure online checkout will be added." data-te="సురక్షిత ఆన్‌లైన్ చెల్లింపు త్వరలో ఏర్పాటు చేస్తాం.">Secure online checkout will be added.</span></div>
+<div class="step"><strong data-en="4. Download" data-te="4. డౌన్‌లోడ్">4. Download</strong><span data-en="Digital downloads will be enabled after setup." data-te="సెటప్ తర్వాత డిజిటల్ డౌన్‌లోడ్లు అందుబాటులో ఉంటాయి.">Digital downloads will be enabled after setup.</span></div>
 </div>
 </section>
+
+<section id="faq" class="info">
+<div class="heading">
+<h2 data-en="Frequently Asked Questions" data-te="తరచుగా అడిగే ప్రశ్నలు">Frequently Asked Questions</h2>
+</div>
+<div class="faq">
+<details><summary data-en="Are the templates ready for download?" data-te="టెంప్లేట్లు డౌన్‌లోడ్‌కు సిద్ధంగా ఉన్నాయా?">Are the templates ready for download?</summary><p data-en="Products are being prepared. Availability will be announced when each bundle is ready." data-te="ప్రస్తుతం ఉత్పత్తులు తయారుచేస్తున్నాం. సిద్ధమైనప్పుడు అందుబాటును ప్రకటిస్తాం.">Products are being prepared. Availability will be announced when each bundle is ready.</p></details>
+<details><summary data-en="Will Telugu drafts be available?" data-te="తెలుగు డ్రాఫ్ట్స్ అందుబాటులో ఉంటాయా?">Will Telugu drafts be available?</summary><p data-en="Yes. English and Telugu resources are planned." data-te="అవును. ఇంగ్లీష్ మరియు తెలుగు వనరులు అందించాలనుకుంటున్నాం.">Yes. English and Telugu resources are planned.</p></details>
+<details><summary data-en="Are these legal advice?" data-te="ఇవి న్యాయ సలహానా?">Are these legal advice?</summary><p data-en="No. Templates are reference materials and must be reviewed by a qualified advocate for the specific facts and applicable law." data-te="కాదు. ఇవి సూచన కోసం మాత్రమే. నిర్దిష్ట పరిస్థితులు మరియు వర్తించే చట్టాల ప్రకారం అర్హత కలిగిన అడ్వకేట్ పరిశీలించాలి.">No. Templates are reference materials and must be reviewed by a qualified advocate for the specific facts and applicable law.</p></details>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="heading">
+<h2 data-en="Contact Legal Mitra" data-te="లీగల్ మిత్రను సంప్రదించండి">Contact Legal Mitra</h2>
+<p data-en="For product enquiries and support, contact us." data-te="ప్రోడక్ట్ వివరాలు మరియు సహాయం కోసం మమ్మల్ని సంప్రదించండి.">For product enquiries and support, contact us.</p>
+</div>
+<a class="btn btn-dark" href="mailto:your-email@example.com" data-en="Email Support" data-te="ఈమెయిల్ ద్వారా సంప్రదించండి">Email Support</a>
+<p style="margin-top:12px;font-size:12px;color:#777">Replace the sample email address with your real support email.</p>
+</section>
+</main>
 
 <footer>
 <p>© 2026 LEGAL MITRA. All Rights Reserved.</p>
-<p>Draft Smart. Practice Better.</p>
-<p>Templates are for reference and require review by a qualified advocate before use.</p>
+<p style="margin:8px">Draft Smart. Practice Better.</p>
+<p><a href="#about">About</a> | <a href="#faq">FAQ</a> | <a href="#contact">Contact</a></p>
+<p class="disclaimer">Legal templates are reference resources, not legal advice. Advocate review is necessary before use. | లీగల్ టెంప్లేట్లు సూచన కోసం మాత్రమే. ఉపయోగించే ముందు అడ్వకేట్ పరిశీలన అవసరం.</p>
 </footer>
 
-<section id="products" style="padding:45px 7%;background:#f7f8fc;">
-  <div style="text-align:center;margin-bottom:25px;">
-    <h2>Our First Legal Draft Bundle</h2>
-    <p>Professional Legal Drafting Templates</p>
-  </div>
+<a class="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
 
-  <div style="background:white;padding:25px;border-radius:12px;max-width:500px;margin:auto;text-align:center;box-shadow:0 4px 18px #17233d15;">
-    <h2 style="color:#172d50;">25 Legal Notice Templates</h2>
-    <p>English Legal Drafting Templates</p>
-    <p>Editable Word Format + PDF Reference</p>
-    <h2 style="color:#a87920;margin:18px;">₹99</h2>
-    <p style="color:#777;font-size:13px;">Coming Soon – Product Launch Preparation</p>
-    <a href="#contact" style="display:inline-block;background:#172d50;color:white;padding:12px 25px;border-radius:6px;text-decoration:none;">Buy Now – ₹99</a>
-</section>
+<script>
+let language="en";
+function toggleLanguage(){
+ language=language==="en"?"te":"en";
+ document.documentElement.lang=language;
+ document.querySelectorAll("[data-en]").forEach(el=>{
+   el.textContent=el.getAttribute("data-"+language);
+ });
+ document.querySelector(".lang").textContent=language==="en"?"తెలుగు":"English";
+ document.getElementById("searchBox").placeholder=language==="en"?"Search legal drafts...":"లీగల్ డ్రాఫ్ట్స్ వెతకండి...";
+}
+function filterCards(){
+ const q=document.getElementById("searchBox").value.toLowerCase();
+ document.querySelectorAll("#productGrid .card").forEach(card=>{
+   card.hidden=!card.innerText.toLowerCase().includes(q)&&!card.dataset.search.includes(q);
+ });
+}
+</script>
 </body>
 </html>
