@@ -4,127 +4,298 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="LEGAL MITRA - English and Telugu legal drafting templates for advocates and law students in India.">
 <title>LEGAL MITRA | Digital Legal Drafting Companion</title>
+<meta name="description" content="Legal drafting templates and document references for advocates, law students and legal professionals in India.">
 <style>
-:root{--navy:#142747;--gold:#e8b85b;--light:#f5f7fb;--text:#26334b;--muted:#69758a}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,"Noto Sans Telugu",sans-serif;background:var(--light);color:var(--text);line-height:1.65}
-a{text-decoration:none}
-header{background:var(--navy);color:white;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:800;letter-spacing:1px}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap}
-nav a{color:white;font-size:14px}
-nav a:hover{color:var(--gold)}
-.lang{background:var(--gold);border:0;border-radius:5px;padding:9px 13px;font-weight:bold;cursor:pointer;color:var(--navy)}
-.hero{background:linear-gradient(120deg,#101e37,#294a77);color:white;text-align:center;padding:80px 7%}
-.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin-bottom:18px}
-.hero p{max-width:720px;margin:0 auto 25px;color:#e1e8f3;font-size:17px}
-.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 23px;border-radius:6px;font-weight:bold;border:0;cursor:pointer}
-.btn:hover{opacity:.88}
+:root{--navy:#101d35;--gold:#d6ad55;--light:#f5f6fa;--white:#fff;--ink:#202b3c}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--light);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:bold;letter-spacing:1px;color:var(--gold)}
+.tagline{font-size:12px;color:#ddd}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:6px;padding:11px 16px;background:var(--gold);color:#172238;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
 .btn-dark{background:var(--navy);color:white}
-section{padding:55px 7%}
-.heading{text-align:center;margin-bottom:30px}
-.heading h2{font-size:29px;color:var(--navy)}
-.heading p{color:var(--muted);margin-top:7px}
-.search{max-width:550px;margin:0 auto 28px;display:flex;gap:8px}
-.search input{width:100%;padding:13px;border:1px solid #d9dfeb;border-radius:7px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:19px}
-.card{background:white;border:1px solid #e5eaf2;border-radius:12px;padding:23px;box-shadow:0 5px 18px #1427470c;display:flex;flex-direction:column;align-items:flex-start}
-.card h3{color:var(--navy);font-size:19px;margin-bottom:9px}
-.card p{color:var(--muted);font-size:14px;margin-bottom:15px}
-.card .price{font-size:23px;font-weight:bold;color:#a87920;margin:8px 0}
-.card .btn{margin-top:auto}
-.tag{background:#edf2f9;color:var(--navy);font-size:12px;padding:5px 9px;border-radius:20px;margin-bottom:12px}
+.hero{text-align:center;padding:65px 18px;background:linear-gradient(130deg,#101d35,#243b60);color:white}
+.hero h1{font-size:36px;margin:0 0 12px}
+.hero p{max-width:700px;margin:0 auto 22px;color:#e4e8ef}
+.container{max-width:1150px;margin:auto;padding:35px 18px}
+.section-title{text-align:center;margin:10px 0 25px}
+.section-title h2{color:var(--navy);margin-bottom:5px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+input,select{padding:13px;border:1px solid #ccd2dc;border-radius:7px;font-size:15px;background:white}
+input{flex:1;min-width:200px}
+select{min-width:190px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.card{background:white;padding:20px;border-radius:10px;border:1px solid #e2e5eb;box-shadow:0 3px 12px #1722380b}
+.card h3{color:var(--navy);margin:0 0 8px;font-size:18px}
+.card p{font-size:13px;color:#687386;min-height:38px}
+.card .price{color:#9b742b;font-size:20px;font-weight:bold;margin:10px 0}
+.card button{margin-top:8px}
 .featured{border:2px solid var(--gold)}
-.info{background:#edf1f8;text-align:center}
-.info p{max-width:760px;margin:10px auto;color:#56647b}
-.steps{max-width:800px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
-.step{background:white;padding:20px;border-radius:10px;text-align:center}
-.step strong{color:var(--navy);display:block;margin-bottom:6px}
-.faq{max-width:800px;margin:auto}
-details{background:white;margin:10px 0;padding:16px;border-radius:8px}
-summary{font-weight:bold;cursor:pointer;color:var(--navy)}
-details p{margin-top:10px;color:var(--muted)}
-.contact{text-align:center}
-footer{background:#101d36;color:#dce3ee;text-align:center;padding:30px 7%;font-size:13px}
-footer a{color:var(--gold);margin:0 7px}
-.disclaimer{font-size:12px;color:#8d9ab0;margin-top:15px}
-.whatsapp{position:fixed;bottom:20px;right:18px;background:#168c52;color:white;padding:13px 17px;border-radius:30px;font-weight:bold;box-shadow:0 4px 14px #0002;z-index:5}
-[hidden]{display:none!important}
-@media(max-width:600px){
-header{justify-content:center}
-nav{justify-content:center;gap:12px}
-.hero{padding:60px 6%}
-section{padding:42px 6%}
-.heading h2{font-size:25px}
-}
+.category{margin:42px 0}
+.category h2{border-bottom:2px solid var(--gold);padding-bottom:10px;color:var(--navy)}
+.category-intro{color:#687386}
+.info{background:white;padding:25px;border-radius:10px;margin:20px 0}
+.info h2{color:var(--navy)}
+footer{background:var(--navy);color:white;text-align:center;padding:28px 15px}
+footer p{font-size:13px;color:#d4d9e2}
+#modal{display:none;position:fixed;inset:0;background:#0009;z-index:99;padding:18px;overflow:auto}
+.modal-box{background:white;max-width:650px;margin:6vh auto;padding:25px;border-radius:12px;position:relative}
+.close{float:right;background:#eee;color:#222}
+.preview-text{background:#f5f6fa;padding:18px;border-radius:8px;white-space:pre-wrap}
+.small{font-size:12px;color:#687386}
+.empty{display:none;padding:20px;text-align:center}
+@media(max-width:600px){.hero h1{font-size:27px}header{justify-content:center;text-align:center}nav{justify-content:center}}
 </style>
 </head>
 <body>
 
 <header>
-<a class="logo" href="#home" style="color:white">LEGAL <span>MITRA</span></a>
-<nav>
-<a href="#home" data-en="Home" data-te="హోమ్">Home</a>
-<a href="#bundles" data-en="Drafts" data-te="డ్రాఫ్ట్స్">Drafts</a>
-<a href="#about" data-en="About" data-te="మా గురించి">About</a>
-<a href="#faq" data-en="FAQ" data-te="ప్రశ్నలు">FAQ</a>
-<a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
-<button class="lang" onclick="toggleLanguage()">తెలుగు</button>
-</nav>
+ <div>
+  <div class="logo">LEGAL MITRA</div>
+  <div class="tagline">Your Digital Legal Drafting Companion</div>
+ </div>
+ <nav>
+  <a href="#home" data-en="Home" data-te="హోమ్">Home</a>
+  <a href="#drafts" data-en="Drafts" data-te="డ్రాఫ్ట్స్">Drafts</a>
+  <a href="#about" data-en="About" data-te="మా గురించి">About</a>
+  <a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+  <button onclick="toggleLanguage()" id="langBtn">తెలుగు</button>
+ </nav>
 </header>
 
-<main>
-<div class="hero" id="home">
-<h1 data-en="Your Digital Legal Drafting Companion" data-te="మీ డిజిటల్ లీగల్ డ్రాఫ్టింగ్ సహచరుడు">Your Digital Legal Drafting Companion</h1>
-<p data-en="Explore organised legal drafting templates for advocates, junior advocates and law students across India. Available in English and Telugu." data-te="భారతదేశంలోని అడ్వకేట్లు, జూనియర్ అడ్వకేట్లు మరియు న్యాయ విద్యార్థుల కోసం ఇంగ్లీష్ మరియు తెలుగులో లీగల్ డ్రాఫ్టింగ్ టెంప్లేట్స్.">Explore organised legal drafting templates for advocates, junior advocates and law students across India. Available in English and Telugu.</p>
-<a class="btn" href="#bundles" data-en="Explore Draft Bundles" data-te="డ్రాఫ్ట్ బండిల్స్ చూడండి">Explore Draft Bundles</a>
+<section class="hero" id="home">
+ <h1 data-en="Legal Drafting Made Simple" data-te="లీగల్ డ్రాఫ్టింగ్ ఇప్పుడు సులభం">Legal Drafting Made Simple</h1>
+ <p data-en="Explore legal drafting references and document templates for advocates, junior advocates and law students." data-te="అడ్వకేట్లు, జూనియర్ అడ్వకేట్లు మరియు లా విద్యార్థుల కోసం లీగల్ డ్రాఫ్టింగ్ నమూనాలు మరియు డాక్యుమెంట్ వివరాలు.">Explore legal drafting references and document templates for advocates, junior advocates and law students.</p>
+ <a class="btn" href="#drafts" data-en="Explore Drafts" data-te="డ్రాఫ్ట్స్ చూడండి">Explore Drafts</a>
+</section>
+
+<main class="container" id="drafts">
+ <div class="section-title">
+  <h2 data-en="Explore Our Legal Drafting Categories" data-te="మా లీగల్ డ్రాఫ్టింగ్ విభాగాలు">Explore Our Legal Drafting Categories</h2>
+  <p data-en="Find the document reference you need." data-te="మీకు కావలసిన డాక్యుమెంట్ నమూనాను కనుగొనండి.">Find the document reference you need.</p>
+ </div>
+
+ <div class="tools">
+  <input id="search" type="search" placeholder="Search drafts..." oninput="filterDrafts()">
+  <select id="categoryFilter" onchange="filterDrafts()">
+   <option value="all">All Categories</option>
+   <option value="notices">Legal Notices</option>
+   <option value="affidavits">Affidavits</option>
+   <option value="property">Property Documents</option>
+   <option value="civil">Civil Court Drafts</option>
+   <option value="criminal">Criminal Court Drafts</option>
+   <option value="family">Family Court Drafts</option>
+   <option value="consumer">Consumer Court Drafts</option>
+   <option value="rti">RTI Applications</option>
+  </select>
+ </div>
+
+ <section class="category" data-category="notices">
+  <h2>01. Legal Notice Templates – 25</h2>
+  <p class="category-intro">Legal notice drafting reference templates.</p>
+  <div class="grid">
+   <article class="card featured"><h3>25 Legal Notice Templates</h3><p>Collection of 25 legal notice drafting references.</p><div class="price">₹99</div><button onclick="showPreview('25 Legal Notice Templates')">View Sample</button><a class="btn btn-dark" href="#contact">Enquire Now</a></article>
+   <article class="card"><h3>Money Recovery Notice</h3><p>Reference for recovery of outstanding money.</p><button onclick="showPreview('Money Recovery Notice')">View Sample</button></article>
+   <article class="card"><h3>Loan Repayment Notice</h3><p>Reference for repayment of a loan.</p><button onclick="showPreview('Loan Repayment Notice')">View Sample</button></article>
+   <article class="card"><h3>Friendly Loan Recovery Notice</h3><p>Reference for recovery of a personal loan.</p><button onclick="showPreview('Friendly Loan Recovery Notice')">View Sample</button></article>
+   <article class="card"><h3>Rent Arrears Notice</h3><p>Reference for unpaid rental amounts.</p><button onclick="showPreview('Rent Arrears Notice')">View Sample</button></article>
+   <article class="card"><h3>Tenant Eviction Notice</h3><p>Reference relating to tenancy termination.</p><button onclick="showPreview('Tenant Eviction Notice')">View Sample</button></article>
+   <article class="card"><h3>Property Encroachment Notice</h3><p>Reference concerning alleged encroachment.</p><button onclick="showPreview('Property Encroachment Notice')">View Sample</button></article>
+   <article class="card"><h3>Property Boundary Dispute Notice</h3><p>Reference for a boundary dispute.</p><button onclick="showPreview('Property Boundary Dispute Notice')">View Sample</button></article>
+   <article class="card"><h3>Sale Agreement Breach Notice</h3><p>Reference for breach of a sale agreement.</p><button onclick="showPreview('Sale Agreement Breach Notice')">View Sample</button></article>
+   <article class="card"><h3>Contract Breach Notice</h3><p>Reference for breach of contract.</p><button onclick="showPreview('Contract Breach Notice')">View Sample</button></article>
+   <article class="card"><h3>Cheque Bounce Notice</h3><p>Reference relating to dishonour of cheque.</p><button onclick="showPreview('Cheque Bounce Notice')">View Sample</button></article>
+   <article class="card"><h3>Unpaid Salary Notice</h3><p>Reference for unpaid salary claims.</p><button onclick="showPreview('Unpaid Salary Notice')">View Sample</button></article>
+   <article class="card"><h3>Employment Dues Notice</h3><p>Reference for employment-related dues.</p><button onclick="showPreview('Employment Dues Notice')">View Sample</button></article>
+   <article class="card"><h3>Wrongful Termination Notice</h3><p>Reference relating to termination disputes.</p><button onclick="showPreview('Wrongful Termination Notice')">View Sample</button></article>
+   <article class="card"><h3>Consumer Complaint Notice</h3><p>Reference for consumer-related grievances.</p><button onclick="showPreview('Consumer Complaint Notice')">View Sample</button></article>
+   <article class="card"><h3>Defective Product Notice</h3><p>Reference for defective goods or products.</p><button onclick="showPreview('Defective Product Notice')">View Sample</button></article>
+   <article class="card"><h3>Refund Demand Notice</h3><p>Reference for a refund request or dispute.</p><button onclick="showPreview('Refund Demand Notice')">View Sample</button></article>
+   <article class="card"><h3>Insurance Claim Notice</h3><p>Reference for an insurance claim dispute.</p><button onclick="showPreview('Insurance Claim Notice')">View Sample</button></article>
+   <article class="card"><h3>Builder Delay Notice</h3><p>Reference for delay in construction or possession.</p><button onclick="showPreview('Builder Delay Notice')">View Sample</button></article>
+   <article class="card"><h3>Apartment Maintenance Dues Notice</h3><p>Reference for unpaid maintenance dues.</p><button onclick="showPreview('Apartment Maintenance Dues Notice')">View Sample</button></article>
+   <article class="card"><h3>Public Nuisance Notice</h3><p>Reference concerning public nuisance.</p><button onclick="showPreview('Public Nuisance Notice')">View Sample</button></article>
+   <article class="card"><h3>Defamation Notice</h3><p>Reference concerning alleged defamatory statements.</p><button onclick="showPreview('Defamation Notice')">View Sample</button></article>
+   <article class="card"><h3>Unauthorized Property Use Notice</h3><p>Reference for unauthorized use of property.</p><button onclick="showPreview('Unauthorized Property Use Notice')">View Sample</button></article>
+   <article class="card"><h3>Partnership Dispute Notice</h3><p>Reference for partnership-related disputes.</p><button onclick="showPreview('Partnership Dispute Notice')">View Sample</button></article>
+   <article class="card"><h3>Return of Documents Notice</h3><p>Reference requesting return of documents.</p><button onclick="showPreview('Return of Documents Notice')">View Sample</button></article>
+   <article class="card"><h3>Business Payment Recovery Notice</h3><p>Reference for outstanding business payments.</p><button onclick="showPreview('Business Payment Recovery Notice')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="affidavits">
+  <h2>02. Affidavits</h2><p class="category-intro">Common affidavit drafting references.</p>
+  <div class="grid">
+   <article class="card"><h3>Name Change Affidavit</h3><p>For name change declaration reference.</p><button onclick="showPreview('Name Change Affidavit')">View Sample</button></article>
+   <article class="card"><h3>Address Proof Affidavit</h3><p>Address declaration reference.</p><button onclick="showPreview('Address Proof Affidavit')">View Sample</button></article>
+   <article class="card"><h3>Date of Birth Affidavit</h3><p>Date of birth declaration reference.</p><button onclick="showPreview('Date of Birth Affidavit')">View Sample</button></article>
+   <article class="card"><h3>Single Status Affidavit</h3><p>Marital status declaration reference.</p><button onclick="showPreview('Single Status Affidavit')">View Sample</button></article>
+   <article class="card"><h3>Lost Document Affidavit</h3><p>Declaration regarding a lost document.</p><button onclick="showPreview('Lost Document Affidavit')">View Sample</button></article>
+   <article class="card"><h3>General Purpose Affidavit</h3><p>General declaration format reference.</p><button onclick="showPreview('General Purpose Affidavit')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="property">
+  <h2>03. Property Documents</h2><p class="category-intro">Property-related document drafting references.</p>
+  <div class="grid">
+   <article class="card"><h3>Sale Agreement</h3><p>Agreement for proposed property sale.</p><button onclick="showPreview('Sale Agreement')">View Sample</button></article>
+   <article class="card"><h3>Sale Deed Checklist</h3><p>Reference checklist for sale deed preparation.</p><button onclick="showPreview('Sale Deed Checklist')">View Sample</button></article>
+   <article class="card"><h3>Rental Agreement</h3><p>Landlord and tenant agreement reference.</p><button onclick="showPreview('Rental Agreement')">View Sample</button></article>
+   <article class="card"><h3>Lease Agreement</h3><p>Lease arrangement drafting reference.</p><button onclick="showPreview('Lease Agreement')">View Sample</button></article>
+   <article class="card"><h3>Gift Deed Reference</h3><p>Gift transfer document reference.</p><button onclick="showPreview('Gift Deed Reference')">View Sample</button></article>
+   <article class="card"><h3>Partition Agreement</h3><p>Family property partition reference.</p><button onclick="showPreview('Partition Agreement')">View Sample</button></article>
+   <article class="card"><h3>Release Deed Reference</h3><p>Release of rights reference.</p><button onclick="showPreview('Release Deed Reference')">View Sample</button></article>
+   <article class="card"><h3>Possession Letter</h3><p>Property possession letter reference.</p><button onclick="showPreview('Possession Letter')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="civil">
+  <h2>04. Civil Court Drafts</h2><p class="category-intro">Civil litigation drafting references.</p>
+  <div class="grid">
+   <article class="card"><h3>Plaint Format</h3><p>Basic civil plaint structure reference.</p><button onclick="showPreview('Plaint Format')">View Sample</button></article>
+   <article class="card"><h3>Written Statement</h3><p>Defendant response structure reference.</p><button onclick="showPreview('Written Statement')">View Sample</button></article>
+   <article class="card"><h3>Interlocutory Application</h3><p>Interim application structure reference.</p><button onclick="showPreview('Interlocutory Application')">View Sample</button></article>
+   <article class="card"><h3>Temporary Injunction Application</h3><p>Injunction application reference.</p><button onclick="showPreview('Temporary Injunction Application')">View Sample</button></article>
+   <article class="card"><h3>Vakalatnama Checklist</h3><p>Vakalatnama preparation checklist.</p><button onclick="showPreview('Vakalatnama Checklist')">View Sample</button></article>
+   <article class="card"><h3>Execution Petition Reference</h3><p>Execution proceeding reference.</p><button onclick="showPreview('Execution Petition Reference')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="criminal">
+  <h2>05. Criminal Court Drafts</h2><p class="category-intro">Criminal proceeding drafting references.</p>
+  <div class="grid">
+   <article class="card"><h3>Bail Application</h3><p>Bail application structure reference.</p><button onclick="showPreview('Bail Application')">View Sample</button></article>
+   <article class="card"><h3>Anticipatory Bail Application</h3><p>Pre-arrest bail application reference.</p><button onclick="showPreview('Anticipatory Bail Application')">View Sample</button></article>
+   <article class="card"><h3>Private Complaint</h3><p>Private complaint structure reference.</p><button onclick="showPreview('Private Complaint')">View Sample</button></article>
+   <article class="card"><h3>Criminal Appeal Memo</h3><p>Criminal appeal structure reference.</p><button onclick="showPreview('Criminal Appeal Memo')">View Sample</button></article>
+   <article class="card"><h3>Criminal Revision Petition</h3><p>Revision petition structure reference.</p><button onclick="showPreview('Criminal Revision Petition')">View Sample</button></article>
+   <article class="card"><h3>Surety Affidavit</h3><p>Surety declaration reference.</p><button onclick="showPreview('Surety Affidavit')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="family">
+  <h2>06. Family Court Drafts</h2><p class="category-intro">Family law document references.</p>
+  <div class="grid">
+   <article class="card"><h3>Divorce Petition</h3><p>Divorce petition structure reference.</p><button onclick="showPreview('Divorce Petition')">View Sample</button></article>
+   <article class="card"><h3>Mutual Consent Divorce Petition</h3><p>Mutual consent petition reference.</p><button onclick="showPreview('Mutual Consent Divorce Petition')">View Sample</button></article>
+   <article class="card"><h3>Maintenance Petition</h3><p>Maintenance claim structure reference.</p><button onclick="showPreview('Maintenance Petition')">View Sample</button></article>
+   <article class="card"><h3>Child Custody Petition</h3><p>Child custody proceeding reference.</p><button onclick="showPreview('Child Custody Petition')">View Sample</button></article>
+   <article class="card"><h3>Restitution of Conjugal Rights</h3><p>Petition structure reference.</p><button onclick="showPreview('Restitution of Conjugal Rights')">View Sample</button></article>
+   <article class="card"><h3>Domestic Violence Application</h3><p>Application structure reference.</p><button onclick="showPreview('Domestic Violence Application')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="consumer">
+  <h2>07. Consumer Court Drafts</h2><p class="category-intro">Consumer dispute drafting references.</p>
+  <div class="grid">
+   <article class="card"><h3>Consumer Complaint</h3><p>Consumer complaint structure reference.</p><button onclick="showPreview('Consumer Complaint')">View Sample</button></article>
+   <article class="card"><h3>Consumer Case Synopsis</h3><p>Case synopsis preparation reference.</p><button onclick="showPreview('Consumer Case Synopsis')">View Sample</button></article>
+   <article class="card"><h3>Evidence Affidavit</h3><p>Evidence affidavit structure reference.</p><button onclick="showPreview('Evidence Affidavit')">View Sample</button></article>
+   <article class="card"><h3>Written Version</h3><p>Opposite party response reference.</p><button onclick="showPreview('Written Version')">View Sample</button></article>
+   <article class="card"><h3>Execution Application</h3><p>Consumer order execution reference.</p><button onclick="showPreview('Execution Application')">View Sample</button></article>
+   <article class="card"><h3>Consumer Appeal Memo</h3><p>Consumer appeal structure reference.</p><button onclick="showPreview('Consumer Appeal Memo')">View Sample</button></article>
+  </div>
+ </section>
+
+ <section class="category" data-category="rti">
+  <h2>08. RTI Applications</h2><p class="category-intro">Right to Information application references.</p>
+  <div class="grid">
+   <article class="card"><h3>General RTI Application</h3><p>General information request reference.</p><button onclick="showPreview('General RTI Application')">View Sample</button></article>
+   <article class="card"><h3>First Appeal under RTI</h3><p>First appeal structure reference.</p><button onclick="showPreview('First Appeal under RTI')">View Sample</button></article>
+   <article class="card"><h3>Second Appeal under RTI</h3><p>Second appeal structure reference.</p><button onclick="showPreview('Second Appeal under RTI')">View Sample</button></article>
+   <article class="card"><h3>RTI for Land Records</h3><p>Land record information request reference.</p><button onclick="showPreview('RTI for Land Records')">View Sample</button></article>
+   <article class="card"><h3>RTI for Government Orders</h3><p>Government order information request.</p><button onclick="showPreview('RTI for Government Orders')">View Sample</button></article>
+   <article class="card"><h3>RTI for Public Information</h3><p>Public authority information request.</p><button onclick="showPreview('RTI for Public Information')">View Sample</button></article>
+  </div>
+ </section>
+ <p class="empty" id="empty">No matching drafts found.</p>
+
+ <section class="info" id="about">
+  <h2 data-en="About LEGAL MITRA" data-te="LEGAL MITRA గురించి">About LEGAL MITRA</h2>
+  <p data-en="LEGAL MITRA is a digital platform concept designed to organize legal drafting references and learning resources for legal professionals and students." data-te="LEGAL MITRA అనేది న్యాయవాదులు మరియు విద్యార్థుల కోసం లీగల్ డ్రాఫ్టింగ్ నమూనాలు, సమాచారాన్ని ఒకచోట అందించే డిజిటల్ వేదిక.">LEGAL MITRA is a digital platform concept designed to organize legal drafting references and learning resources for legal professionals and students.</p>
+ </section>
+
+ <section class="info">
+  <h2 data-en="How It Works" data-te="ఇది ఎలా పనిచేస్తుంది">How It Works</h2>
+  <p>1. Browse the required category.</p>
+  <p>2. View the available sample or details.</p>
+  <p>3. Contact us for product availability and purchase information.</p>
+  <p class="small">Online payment and automatic downloads are not active yet.</p>
+ </section>
+
+ <section class="info" id="contact">
+  <h2 data-en="Contact Us" data-te="మమ్మల్ని సంప్రదించండి">Contact Us</h2>
+  <p>For product enquiries and information:</p>
+  <p>Email: <strong>your-email@example.com</strong></p>
+  <p class="small">Replace this placeholder with your actual business email before publishing.</p>
+ </section>
+</main>
+
+<footer>
+ <div class="logo">LEGAL MITRA</div>
+ <p>Draft Smart. Practice Better.</p>
+ <p>© 2026 LEGAL MITRA. All Rights Reserved.</p>
+ <p>Legal drafting references only. Not a substitute for professional legal advice.</p>
+</footer>
+
+<div id="modal" onclick="if(event.target===this)closePreview()">
+ <div class="modal-box">
+  <button class="close" onclick="closePreview()">✕ Close</button>
+  <h2 id="previewTitle">Document Preview</h2>
+  <div class="preview-text" id="previewContent"></div>
+  <p class="small">This is an illustrative preview only. It is not a complete legal document.</p>
+  <button onclick="closePreview()">Close Preview</button>
+ </div>
 </div>
 
-<section id="bundles">
-<div class="heading">
-<h2 data-en="Explore Legal Draft Bundles" data-te="లీగల్ డ్రాఫ్ట్ బండిల్స్">Explore Legal Draft Bundles</h2>
-<p data-en="Choose the drafting resources you need" data-te="మీకు అవసరమైన డ్రాఫ్టింగ్ ఫార్మాట్లను ఎంచుకోండి">Choose the drafting resources you need</p>
-</div>
+<script>
+let currentLanguage="en";
 
-<div class="search">
-<input id="searchBox" type="search" placeholder="Search legal drafts..." aria-label="Search legal drafts" oninput="filterCards()">
-</div>
+function toggleLanguage(){
+ currentLanguage=currentLanguage==="en"?"te":"en";
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=el.getAttribute(currentLanguage==="en"?"data-en":"data-te");
+ });
+ document.getElementById("langBtn").textContent=currentLanguage==="en"?"తెలుగు":"English";
+ document.getElementById("search").placeholder=currentLanguage==="en"?"Search drafts...":"డ్రాఫ్ట్స్ వెతకండి...";
+}
 
-<div class="grid" id="productGrid">
+function showPreview(name){
+ document.getElementById("previewTitle").textContent=name;
+ let content=currentLanguage==="en"
+ ? "DOCUMENT: "+name+"\n\nThis is a sample preview page for the selected document.\n\nParty / Applicant Details: [To be filled]\n\nRelevant Facts: [To be filled]\n\nRelief / Request: [To be filled]\n\nDate: [DD/MM/YYYY]\nPlace: [Place]\n\nNote: The complete draft must be prepared according to the facts, applicable law and court or authority requirements."
+ : "డాక్యుమెంట్: "+name+"\n\nఇది ఎంపిక చేసిన డాక్యుమెంట్‌కు సంబంధించిన నమూనా ప్రివ్యూ మాత్రమే.\n\nపార్టీ / దరఖాస్తుదారు వివరాలు: [పూరించాలి]\n\nసంబంధిత విషయాలు: [పూరించాలి]\n\nకోరుతున్న ఉపశమనం / అభ్యర్థన: [పూరించాలి]\n\nతేదీ: [DD/MM/YYYY]\nస్థలం: [స్థలం]\n\nగమనిక: పూర్తి డ్రాఫ్ట్‌ను వాస్తవాలు, వర్తించే చట్టం మరియు కోర్టు లేదా సంబంధిత అధికార నిబంధనలకు అనుగుణంగా తయారు చేయాలి.";
+ document.getElementById("previewContent").textContent=content;
+ document.getElementById("modal").style.display="block";
+}
+function closePreview(){document.getElementById("modal").style.display="none";}
 
-<div class="card featured" data-search="legal notices money recovery property cheque bounce">
-<span class="tag" data-en="Featured Product" data-te="ప్రత్యేక ఉత్పత్తి">Featured Product</span>
-<h3 data-en="25 Legal Notice Templates" data-te="25 లీగల్ నోటీస్ టెంప్లేట్స్">25 Legal Notice Templates</h3>
-<p data-en="A collection of legal notice drafting formats for common situations. English and Telugu versions are planned." data-te="సాధారణ అవసరాల కోసం లీగల్ నోటీస్ డ్రాఫ్టింగ్ ఫార్మాట్ల సమాహారం. ఇంగ్లీష్ మరియు తెలుగు వెర్షన్లు రూపొందించాల్సి ఉన్నాయి.">A collection of legal notice drafting formats for common situations. English and Telugu versions are planned.</p>
-<div class="price">₹99</div>
-<p data-en="Digital product · Launch preparation" data-te="డిజిటల్ ప్రోడక్ట్ · ప్రారంభానికి సిద్ధమవుతోంది">Digital product · Launch preparation</p><a class="btn btn-dark" href="#template01" data-en="View Sample" data-te="నమూనా చూడండి">View Sample</a>
-<a class="btn btn-dark" href="#contact" data-en="Buy Now – ₹99" data-te="ఇప్పుడే కొనండి – ₹99">Buy Now – ₹99</a>
-</div>
+function filterDrafts(){
+ let q=document.getElementById("search").value.toLowerCase();
+ let category=document.getElementById("categoryFilter").value;
+ let visible=0;
+ document.querySelectorAll(".category").forEach(section=>{
+  let sectionCategory=section.getAttribute("data-category");
+  let categoryMatch=category==="all"||category===sectionCategory;
+  let cards=section.querySelectorAll(".card");
+  let sectionVisible=0;
+  cards.forEach(card=>{
+   let match=card.textContent.toLowerCase().includes(q);
+   let show=categoryMatch&&match;
+   card.style.display=show?"block":"none";
+   if(show){visible++;sectionVisible++;}
+  });
+  section.style.display=sectionVisible>0?"block":"none";
+ });
+ document.getElementById("empty").style.display=visible===0?"block":"none";
+}
+</script>
+</body>
+</html>
 
-<div class="card" data-search="affidavits declarations name change noc">
-<span class="tag">01</span>
-<h3 data-en="Affidavits & Declarations" data-te="అఫిడవిట్లు మరియు డిక్లరేషన్లు">Affidavits & Declarations</h3>
-<p data-en="General affidavits, name change, declarations and undertakings." data-te="జనరల్ అఫిడవిట్లు, పేరు మార్పు, డిక్లరేషన్లు మరియు అండర్‌టేకింగ్స్.">General affidavits, name change, declarations and undertakings.</p>
-<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
-</div>
-
-<div class="card" data-search="property sale rental lease gift partition">
-<span class="tag">02</span>
-<h3 data-en="Property Documents" data-te="ఆస్తి పత్రాలు">Property Documents</h3>
-<p data-en="Sale agreements, rental agreements, gift and partition formats." data-te="సేల్ అగ్రిమెంట్లు, అద్దె ఒప్పందాలు, గిఫ్ట్ మరియు పార్టిషన్ ఫార్మాట్లు.">Sale agreements, rental agreements, gift and partition formats.</p>
-<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
-</div>
-
-<div class="card" data-search="civil court plaint written statement injunction">
-<span class="tag">03</span>
-<h3 data-en="Civil Court Drafts" data-te="సివిల్ కోర్టు డ్రాఫ్ట్స్">Civil Court Drafts</h3>
-<p data-en="Plaints, written statements, injunction and petition formats." data-te="ప్లెయింట్లు, రాతపూర్వక సమాధానాలు, ఇంజంక్షన్ మరియు పిటిషన్ ఫార్మాట్లు.">Plaints, written statements, injunction and petition formats.</p>
-<div class="price" data-en="Coming Soon" data-te="త్వరలో">Coming Soon</div>
-</div>
 
 <div class="card" data-search="criminal court bail complaint petition">
 <span class="tag">04</span>
